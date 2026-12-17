@@ -1,67 +1,60 @@
 # Homm3_RL_PGX
 
-A vectorized environment for the tactical battle module of Heroes of Might and Magic III,
-implemented as a pure tensor function in JAX and compiled with XLA.
-The environment, the tree search and the neural network all run entirely on the
-accelerator, in a single compiled program.
+Tensorowy symulator walki taktycznej z *Heroes of Might and Magic III*,
+napisany w JAX i kompilowany przez XLA, wraz z pomiarami kosztu
+poszczegolnych mechanik, rezydencji w cache i narzutu przeszukiwania drzewa.
 
-The code was written for a master's thesis, *"Vectorization of Turn-Based Tactical Game Environments on Hardware Accelerators for Reinforcement Learning Algorithms"* (*„Wektoryzacja środowisk turowych gier taktycznych na akceleratorach sprzętowych dla algorytmów uczenia ze wzmocnieniem"*), at Warsaw University of Technology.
+Repozytorium towarzyszy artykulowi zlozonemu na ICCS 2027.
 
-## What's here
+## Gdzie co jest
 
-| Directory | Contents |
+| katalog | zawartosc |
 |---|---|
-| `src/` | code: simulation engine, training loop, evaluation, recording, benchmarks |
-| `data/` | static unit tables and engine input data |
-| `wyniki/` | raw results of the throughput and search-cost measurements |
-| `demo/` | recordings of played games and a sample replay |
-| `scripts/` | launch script |
+| `homm3_modularny/` | symulator modularny: rdzen plus rejestr mechanik. Kazda konfiguracja kompiluje sie osobno, wiec wylaczona mechanika nie zostawia sladu w grafie. To na nim robione sa ablacje. |
+| `src/` | silnik monolityczny i petla treningowa uzyte w czesci o jakosci agenta. |
+| `data/` | tablica stworow (`homm3_static_lut.npy`, 191 pozycji) i jej zrodlo w CSV. |
+| `pomiary/przepustowosc/` | surowe wyniki `bench_*.json`: przepustowosc, skany po wsadzie, po budzecie symulacji i po glebokosci drzewa. |
+| `pomiary/liczniki/` | liczniki Nsight Compute (`ncu_*.csv`) i slady Nsight Systems. |
+| `pomiary/hlo/` | zrzuty HLO dla dwoch wsadow, do sprawdzania co kompilator faktycznie wyemitowal. |
+| `pomiary/stan/` | skan po rozmiarze stanu przy stalej pojemnosci cache. |
+| `narzedzia/` | skrypty pomiarowe i rysujace. |
+| `future_work/` | dane serii treningowej: turnieje, krzywe uczenia, protokol. |
+| `demo/` | nagrania partii. |
+| `archiwum/` | wczesniejsze wersje silnika i logi, zostawione dla przejrzystosci. |
 
-### Key files
+## Ktory plik odpowiada ktoremu wynikowi
 
-- `src/jax_engine_v3.py`: the simulator, with the game rules as a pure tensor function
-- `src/train8.py`: the AlphaZero loop (PUCT and Gumbel MuZero, via `mctx`)
-- `src/ewal8.py`: evaluation and tournaments between models
-- `src/nagraj8.py`: records a game's progress to a replay file
-- `src/podglad8.py`: plays back a replay
+| wynik w artykule | plik |
+|---|---|
+| koszt kazdej z dziewieciu mechanik klasy III | `homm3_modularny` + `pomiary/przepustowosc/` |
+| zalamanie przepustowosci i rezydencja L2 | `pomiary/przepustowosc/bench_l2-v3_v3.json`, `pomiary/liczniki/` |
+| prog a rozmiar stanu | `pomiary/stan/` |
+| wykladniki kosztu decyzji wobec budzetu symulacji | `bench_wykladnik_v3.json`, `bench_depth-ref_v3.json`, `bench_depth20_v3.json`, `bench_depth40_v3.json` |
+| przesuniecie waskiego gardla do drzewa (PUCT i Gumbel) | `bench_moc-czysta_v3.json` |
+| zwezanie korzenia przez PUCT | `glebokosc_cpuct.json` |
+| rozklad liczby akcji dopuszczalnych | `bench_epizod_v3.json`, `bench_epizod-dlugi_v3.json` |
+| jakosc agenta, PUCT wobec Gumbela | `future_work/` |
 
-## Quick start
+## Szczegoly pomiarowe, ktorych nie ma w artykule
 
-```bash
-pip install -r requirements.txt     # or: docker build -t homm3rl .
+- **Sprzet i oprogramowanie.** NVIDIA RTX 5000 Ada Generation, sterownik
+  `580.178.04`, JAX i jaxlib `0.6.2`, CUDA `12.1`, zegar SM przypiety na
+  2550 MHz. Metadane kazdego przebiegu sa w polu `otoczenie` w plikach JSON.
+- **Determinizm.** `--xla_gpu_deterministic_ops` bylo WYLACZONE. Wlaczenie go
+  kosztuje okolo 27 procent przepustowosci, bo wymusza nieatomowe rozproszenia,
+  a kazdy zapis do pol jednostki jest rozproszeniem.
+- **Ziarna.** Pomiary czasu to najszybszy z pieciu przebiegow dla ziaren 0, 1
+  i 2. Wielkosci raportowane przez kompilator sa deterministyczne i zapisane
+  raz, przy B = 2048.
+- **CPU wobec GPU.** Epizody nie sa identyczne co do bitu: poczatkowe
+  liczebnosci stosow licza sie przez obcinajace dzielenie zmiennoprzecinkowe,
+  a kolejnosc zaokraglen potrafi przesunac stos o jedna jednostke.
+- **Tablica stworow.** Przy jej braku silnik po cichu uzywa puli awaryjnej
+  o dwunastu stworach i mowi o tym na stderr. Liczby zalezne od zawartosci
+  puli beda wtedy inne.
 
-# watch a sample game
-python src/podglad8.py --powtorka demo/przyklad_powtorki.json
+## Uruchamianie
 
-# training
-python src/train8.py --help
-```
-
-## Representation
-
-**Observation**: an `11 × 15 × 12` grid. The board is hexagonal, with twelve channels per cell.
-
-**Action space**: `a = 8h + p`, where `h` is the hex index and `p` is the operation plane:
-`0` move, `1–6` melee attack in one of the six hex directions, `7` ranged attack.
-Two global actions (defend, wait) are added, for **1322** nominal actions in total,
-of which an average of **69** are legal.
-
-**Network**: three 3×3 convolutional layers with 64 channels each, followed by a policy head
-(a 1×1 convolution onto the action planes) and a value head. It has about 2.8 million parameters.
-Action legality is enforced by a mask computed by the simulator, not learned.
-
-## Selected results
-
-- **371k steps/s** on a single accelerator, at batch size 2048
-- about **600×** more than the reference engine vcmi-gym (612 steps/s on 8 processes)
-- decision cost grows **superlinearly**, as `N^2.32` in the simulation budget
-- the same simulator inside the search tree is **76× slower**, so the bottleneck
-  moves from the environment to the search algorithm
-- PUCT with the default constant **degenerates during training**: root coverage
-  drops from 56 to fewer than 7 actions
-
-## License and citation
-
-MIT, see [LICENSE](LICENSE).
-
-I left the file and directory names (`wyniki`, `przyklad_powtorki.json`, `--powtorka`, and so on) as they are, since they have to match the code. If you want English names too, I'd need to rename them in the repo as well.
+Pomiary odpalaja sie w kontenerze; patrz `Dockerfile` i
+`homm3_modularny/uruchom/`. Kolejnosc etapow opisuje
+`homm3_modularny/README.md`.
