@@ -41,7 +41,7 @@ Repozytorium towarzyszy artykulowi zlozonemu na ICCS 2027.
   `580.178.04`, JAX i jaxlib `0.6.2`, CUDA `12.1`, zegar SM przypiety na
   2550 MHz. Metadane kazdego przebiegu sa w polu `otoczenie` w plikach JSON.
 - **Determinizm.** `--xla_gpu_deterministic_ops` bylo WYLACZONE. Wlaczenie go
-  kosztuje okolo 27 procent przepustowosci, bo wymusza nieatomowe rozproszenia,
+  kosztuje 28 procent przepustowosci przy B = 2048 (`pomiary/determinizm/`), bo wymusza nieatomowe rozproszenia,
   a kazdy zapis do pol jednostki jest rozproszeniem.
 - **Ziarna.** Pomiary czasu to najszybszy z pieciu przebiegow dla ziaren 0, 1
   i 2. Wielkosci raportowane przez kompilator sa deterministyczne i zapisane

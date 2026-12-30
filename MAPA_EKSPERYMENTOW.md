@@ -38,10 +38,10 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 | | akcje legalne 1,39x, ponad 94% buforu puste | `W/akcje.json` | `eksperymenty.py akcje` |
 | Agent (`trening`) | krzywe, wyniki koncowe, korzen | `future_work/analiza/pomiary_rozdzial8.csv`, `tabela_koncowa.tex`, `future_work/logi/` | `src/train8.py` |
 | | turniej, remisy, wplyw drzewa przy ewaluacji | `future_work/analiza/turniej.csv` | `src/ewal8.py` |
-| Pitfalls (`pulapki`) | 6,3% par | komentarz w `homm3/rdzen.py` (`zadaj_obrazenia`) | - |
+| Pitfalls (`pulapki`) | sufit z 90/30 daje 4 na karcie; udzial 6,3% z komentarza sie nie odtworzyl (9-14%), wiec nie ma go w artykule | komentarz w `homm3/rdzen.py` (`zadaj_obrazenia`) | - |
 | | reset 1,81 / 1,91 / 1,97 | `W/wznawianie.json` | `eksperymenty.py wznawianie` |
 | | 139 epizodow na 204800 krokow | `P/kontrola.json` | `src/benchark.py` |
-| Reproducibility | 29% kosztu operacji deterministycznych (364975 -> 259945) | tylko `homm3_modularny/README.md` | - |
+| Reproducibility | 28% kosztu operacji deterministycznych przy B = 2048 (371484 -> 266219; 18% przy B = 4096) | `pomiary/determinizm/20261230-185845/` | `eksperymenty.py klasa2` z `XLA_FLAGS=--xla_gpu_deterministic_ops=true` |
 
 `uruchom/kolejka.sh` odtwarza caly plan pomiarow silnika modularnego.
 
@@ -51,7 +51,6 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
   zastapiony przez `pomiary/zasieg_gesty/20261230-172058/`. Nowy skan potwierdza
   szczyty i plato, ale NIE odtwarza rozrzutu 10,1% przy B = 12288 (0,05%), wiec
   twierdzenie o dwoch rezimach usunieto z artykulu.
-- Surowy pomiar kosztu operacji deterministycznych.
 
 ## Pulapki przy czytaniu danych
 
@@ -71,7 +70,7 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 4. **Dwa silniki.** `P/` i `L/` to silnik monolityczny (szczyt 371011),
    `W/` to modularny (358040). Oba gesty, chyba ze nazwa ma `gather`.
 5. **Powtorzenia** roznia sie miedzy plikami (5, 7, 8 lub 15; `sims_sweep` 2).
-   Zegar SM zapisany w `otoczenie`: 2550-2700 MHz, nie zawsze 2550.
+   Zegar SM zapisany w `otoczenie`: 2550-2715 MHz, nie zawsze 2550.
    Sterownik: 580.178.04 w `W/`, 580.173.02 w `P/`,
    580.196.11 w `pomiary/zasieg_gesty/`.
 
