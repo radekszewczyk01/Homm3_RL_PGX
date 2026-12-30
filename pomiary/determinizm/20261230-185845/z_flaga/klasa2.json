@@ -1,0 +1,87 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "27fc17474d7a",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "--xla_gpu_deterministic_ops=true",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.196.11"
+    ],
+    "gpu_zegar_sm": [
+      "2700 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "0 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "595 MiB"
+    ],
+    "czas": "2026-12-30T19:04:13"
+  },
+  "wiersze": [
+    {
+      "kanalow_dodanych": 0,
+      "kanalow": 12,
+      "D": 10479,
+      "D_wzgl": 1.0,
+      "B_opt_przewidywany": 2053.3237446321214,
+      "B_zmierzony_najlepszy": 2048,
+      "szczyt_krokow_na_sekunde": 266218.56052311824,
+      "krzywa": [
+        {
+          "wsad": 1024,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 237642.3892329188,
+          "krokow_na_sekunde_mediana": 237527.44103944657,
+          "czas_najkrotszy_s": 0.21544977798475884,
+          "czas_mediana_s": 0.2155540419917088,
+          "odchylenie_pct": 0.11224739901369402,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 20.466796875
+        },
+        {
+          "wsad": 2048,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 266218.56052311824,
+          "krokow_na_sekunde_mediana": 265665.7054005835,
+          "czas_najkrotszy_s": 0.38464635898708366,
+          "czas_mediana_s": 0.3854468149947934,
+          "odchylenie_pct": 0.11196116530750691,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 40.93359375
+        },
+        {
+          "wsad": 4096,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 170846.20225181602,
+          "krokow_na_sekunde_mediana": 170641.32572200242,
+          "czas_najkrotszy_s": 1.1987389669811819,
+          "czas_mediana_s": 1.2001782049774192,
+          "odchylenie_pct": 0.05082904909131897,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 81.8671875
+        }
+      ]
+    }
+  ]
+}
