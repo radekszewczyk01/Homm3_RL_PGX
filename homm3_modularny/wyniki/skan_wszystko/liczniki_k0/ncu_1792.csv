@@ -1,0 +1,4 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==PROF== Connected to process 7474 (/usr/bin/python3.10)
+==PROF== Disconnected from process 7474
+==WARNING== No kernels were profiled.

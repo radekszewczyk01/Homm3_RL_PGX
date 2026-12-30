@@ -1,0 +1,43 @@
+  udzial  wywolan    suma [us]  jadro
+------------------------------------------------------------------------------
+  19.30%        4        756.6  input_scatter_fusion_3
+   7.08%        4        277.5  loop_select_fusion_1
+   5.43%        4        212.8  loop_select_fusion_2
+   5.34%        4        209.4  input_reduce_fusion_2
+   4.61%        4        180.5  input_reduce_fusion_5
+   3.98%        4        155.9  wrapped_add
+   2.95%        4        115.8  loop_negate_fusion
+   2.88%       11        112.7  input_reduce_fusion
+   2.45%        5         96.1  loop_broadcast_fusion
+   1.98%       20         77.8  input_concatenate_fusion
+   1.76%        4         68.9  loop_select_fusion_3
+   1.59%        8         62.4  loop_select_fusion
+   1.56%        4         61.2  input_reduce_fusion_4
+   1.36%        4         53.3  input_scatter_fusion_4
+   1.34%       12         52.7  loop_transpose_fusion_2
+
+Dominuje: input_scatter_fusion_3
+Udzial w czasie: 19.3%
+
+Regex do ncu:
+    --kernel-name regex:^input_scatter_fusion_3$
+
+UWAGA: nazwe o tym samym prefiksie 'input_scatter_fusion' nosi 12 roznych jader:
+     19.30%  input_scatter_fusion_3
+      1.36%  input_scatter_fusion_4
+      1.30%  input_scatter_fusion
+      1.29%  input_scatter_fusion_1
+      0.91%  input_scatter_fusion_7
+      0.69%  input_scatter_fusion_2
+      0.50%  input_scatter_fusion_8
+      0.44%  input_scatter_fusion_5
+      0.43%  input_scatter_fusion_6
+      0.39%  input_scatter_fusion_11
+      0.35%  input_scatter_fusion_10
+      0.32%  input_scatter_fusion_9
+  Zbieranie po prefiksie usrednia je razem i slad pamieciowy
+  wyliczony z takich danych nie nalezy do zadnego z nich.
+  Uzyj regexa zakotwiczonego, podanego wyzej.
+
+UWAGA: zadne jadro nie dominuje wyraznie. Zbierz liczniki z kilku
+najwiekszych i podaj je osobno, albo zwaz je czasem.

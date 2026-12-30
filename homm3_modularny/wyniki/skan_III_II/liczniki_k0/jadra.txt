@@ -1,0 +1,23 @@
+  udzial  wywolan    suma [us]  jadro
+------------------------------------------------------------------------------
+  71.61%      204      24548.2  input_reduce_fusion
+   3.25%      204       1115.5  loop_select_fusion
+   1.93%      219        662.5  loop_add_fusion_2
+   1.42%        5        485.2  wrapped_broadcast
+   1.06%       25        362.7  input_scatter_fusion_9
+   0.90%       56        307.6  loop_add_select_fusion
+   0.75%       57        256.7  input_scatter_fusion
+   0.67%       71        230.7  input_concatenate_fusion
+   0.65%       57        223.4  loop_slice_fusion
+   0.63%       56        217.3  loop_select_fusion_1
+   0.62%       56        214.0  input_scatter_fusion_1
+   0.60%       56        206.2  input_scatter_fusion_2
+   0.59%       60        201.6  loop_add_fusion_1
+   0.51%        4        174.7  wrapped_add
+   0.43%       48        146.5  loop_add_fusion
+
+Dominuje: input_reduce_fusion
+Udzial w czasie: 71.6%
+
+Regex do ncu:
+    --kernel-name regex:^input_reduce_fusion$

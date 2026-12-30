@@ -1,0 +1,31 @@
+  udzial  wywolan    suma [us]  jadro
+------------------------------------------------------------------------------
+  47.50%      160      19534.1  input_reduce_fusion_5
+  12.35%       44       5079.5  input_reduce_fusion
+   3.23%      441       1328.5  loop_add_fusion_3
+   2.46%      224       1010.7  loop_dynamic_slice_select_subtract_fusion_2
+   2.16%      161        888.7  loop_select_fusion_2
+   2.15%      224        882.8  loop_dynamic_update_slice_fusion_7
+   2.04%      224        839.2  loop_dynamic_update_slice_fusion_8
+   1.77%      224        726.2  input_reduce_fusion_3
+   1.74%      224        714.7  loop_dynamic_update_slice_fusion_6
+   1.18%        5        485.2  wrapped_broadcast
+   0.89%       25        367.5  input_scatter_fusion_9
+   0.84%        4        347.3  wrapped_add
+   0.78%       56        319.9  loop_add_select_fusion
+   0.72%       44        296.9  loop_select_fusion
+   0.61%       57        252.7  input_scatter_fusion
+
+Dominuje: input_reduce_fusion_5
+Udzial w czasie: 47.5%
+
+Regex do ncu:
+    --kernel-name regex:^input_reduce_fusion_5$
+
+UWAGA: nazwe o tym samym prefiksie 'input_reduce_fusion' nosi 3 roznych jader:
+     47.50%  input_reduce_fusion_5
+     12.35%  input_reduce_fusion
+      1.77%  input_reduce_fusion_3
+  Zbieranie po prefiksie usrednia je razem i slad pamieciowy
+  wyliczony z takich danych nie nalezy do zadnego z nich.
+  Uzyj regexa zakotwiczonego, podanego wyzej.
