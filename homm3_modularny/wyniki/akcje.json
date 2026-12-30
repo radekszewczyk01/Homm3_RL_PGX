@@ -1,0 +1,182 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "a6084192096b",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.178.04"
+    ],
+    "gpu_zegar_sm": [
+      "2670 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "0 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "626 MiB"
+    ],
+    "czas": "2026-11-22T22:09:57"
+  },
+  "z_pracy": {
+    "losowy": {
+      "srednia": 76.5,
+      "odchylenie": 32.9,
+      "mediana": 69,
+      "p05": 35,
+      "p95": 145,
+      "wypelnienie_pct": 5.8
+    },
+    "zachlanny": {
+      "srednia": 69.2,
+      "odchylenie": 31.4,
+      "mediana": 62,
+      "p05": 31,
+      "p95": 136,
+      "wypelnienie_pct": 5.2
+    }
+  },
+  "wiersze": [
+    {
+      "tryb": "zachlanny",
+      "wsad": 2048,
+      "kroki": 100,
+      "obserwacji": 204800,
+      "A": 1322,
+      "srednia": 66.8486328125,
+      "odchylenie": 29.675461672475265,
+      "min": 1,
+      "p05": 28,
+      "mediana": 62,
+      "p95": 124,
+      "max": 191,
+      "wypelnienie_pct": 5.056628805786687,
+      "pusty_bufor_pct": 94.94337119421331,
+      "zakonczen": 3276,
+      "dlugosc_epizodu": 62.51526251526251,
+      "horyzont_krokow": 100,
+      "konfiguracja": "odniesienie (zachlanny)",
+      "z_pracy": 69.2,
+      "odchylka_pct": -3.397929461705207
+    },
+    {
+      "tryb": "losowy",
+      "wsad": 2048,
+      "kroki": 100,
+      "obserwacji": 204800,
+      "A": 1322,
+      "srednia": 80.1664501953125,
+      "odchylenie": 34.455381365973416,
+      "min": 1,
+      "p05": 32,
+      "mediana": 75,
+      "p95": 146,
+      "max": 209,
+      "wypelnienie_pct": 6.064028002671143,
+      "pusty_bufor_pct": 93.93597199732886,
+      "zakonczen": 48,
+      "dlugosc_epizodu": 4266.666666666667,
+      "horyzont_krokow": 100,
+      "konfiguracja": "odniesienie (losowy)",
+      "z_pracy": 76.5,
+      "odchylka_pct": 4.792745353349681
+    },
+    {
+      "tryb": "zachlanny",
+      "wsad": 2048,
+      "kroki": 100,
+      "obserwacji": 204800,
+      "A": 1982,
+      "srednia": 77.390068359375,
+      "odchylenie": 32.398618240019346,
+      "min": 1,
+      "p05": 32,
+      "mediana": 73,
+      "p95": 138,
+      "max": 230,
+      "wypelnienie_pct": 3.904645224993693,
+      "pusty_bufor_pct": 96.0953547750063,
+      "zakonczen": 3423,
+      "dlugosc_epizodu": 59.83055799006719,
+      "horyzont_krokow": 100,
+      "konfiguracja": "I_4 (zachlanny)"
+    },
+    {
+      "tryb": "losowy",
+      "wsad": 2048,
+      "kroki": 100,
+      "obserwacji": 204800,
+      "A": 1982,
+      "srednia": 83.301484375,
+      "odchylenie": 35.3056455701458,
+      "min": 1,
+      "p05": 34,
+      "mediana": 79,
+      "p95": 150,
+      "max": 239,
+      "wypelnienie_pct": 4.202900321644803,
+      "pusty_bufor_pct": 95.7970996783552,
+      "zakonczen": 110,
+      "dlugosc_epizodu": 1861.8181818181818,
+      "horyzont_krokow": 100,
+      "konfiguracja": "I_4 (losowy)"
+    },
+    {
+      "tryb": "zachlanny",
+      "wsad": 2048,
+      "kroki": 100,
+      "obserwacji": 204800,
+      "A": 2642,
+      "srednia": 92.9389306640625,
+      "odchylenie": 41.19302381430496,
+      "min": 1,
+      "p05": 33,
+      "mediana": 89,
+      "p95": 168,
+      "max": 264,
+      "wypelnienie_pct": 3.517749078882002,
+      "pusty_bufor_pct": 96.482250921118,
+      "zakonczen": 3312,
+      "dlugosc_epizodu": 61.83574879227053,
+      "horyzont_krokow": 100,
+      "konfiguracja": "wszystko (zachlanny)"
+    },
+    {
+      "tryb": "losowy",
+      "wsad": 2048,
+      "kroki": 100,
+      "obserwacji": 204800,
+      "A": 2642,
+      "srednia": 89.946533203125,
+      "odchylenie": 41.63241010305711,
+      "min": 2,
+      "p05": 33,
+      "mediana": 84,
+      "p95": 168,
+      "max": 270,
+      "wypelnienie_pct": 3.4044864951977667,
+      "pusty_bufor_pct": 96.59551350480223,
+      "zakonczen": 63,
+      "dlugosc_epizodu": 3250.7936507936506,
+      "horyzont_krokow": 100,
+      "konfiguracja": "wszystko (losowy)"
+    }
+  ]
+}

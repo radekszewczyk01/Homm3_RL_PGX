@@ -1,0 +1,325 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "a27046d83d23",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.178.04"
+    ],
+    "gpu_zegar_sm": [
+      "2655 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "29 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "4442 MiB"
+    ],
+    "czas": "2026-11-22T23:26:03"
+  },
+  "wiersze": [
+    {
+      "kanalow_dodanych": 0,
+      "kanalow": 14,
+      "D": 11827,
+      "D_wzgl": 1.0,
+      "B_opt_przewidywany": 1819.2931022237253,
+      "B_zmierzony_najlepszy": 8192,
+      "szczyt_krokow_na_sekunde": 1355113.4774457552,
+      "krzywa": [
+        {
+          "wsad": 2048,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 1142973.3137587407,
+          "krokow_na_sekunde_mediana": 1136981.9068548463,
+          "czas_najkrotszy_s": 0.08959089312702417,
+          "czas_mediana_s": 0.09006299870088696,
+          "odchylenie_pct": 0.9634965427093894,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 46.19921875
+        },
+        {
+          "wsad": 4096,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 1297373.1889981297,
+          "krokow_na_sekunde_mediana": 1295824.0467231849,
+          "czas_najkrotszy_s": 0.15785743203014135,
+          "czas_mediana_s": 0.1580461487174034,
+          "odchylenie_pct": 0.40177157808057473,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 92.3984375
+        },
+        {
+          "wsad": 6144,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 1318454.845990394,
+          "krokow_na_sekunde_mediana": 1315542.049969729,
+          "czas_najkrotszy_s": 0.23300001583993435,
+          "czas_mediana_s": 0.2335159108042717,
+          "odchylenie_pct": 0.10842569170496447,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 138.59765625
+        },
+        {
+          "wsad": 8192,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 1355113.4774457552,
+          "krokow_na_sekunde_mediana": 1353230.2572636434,
+          "czas_najkrotszy_s": 0.3022625092417002,
+          "czas_mediana_s": 0.30268315225839615,
+          "odchylenie_pct": 0.10455437781447614,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 184.796875
+        },
+        {
+          "wsad": 10240,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 1328835.6885809533,
+          "krokow_na_sekunde_mediana": 1327493.5821265914,
+          "czas_najkrotszy_s": 0.38529970590025187,
+          "czas_mediana_s": 0.38568924693390727,
+          "odchylenie_pct": 0.08531123055764166,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 230.99609375
+        },
+        {
+          "wsad": 12288,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 1296188.505495958,
+          "krokow_na_sekunde_mediana": 1295231.8427140801,
+          "czas_najkrotszy_s": 0.4740051291882992,
+          "czas_mediana_s": 0.47435523103922606,
+          "odchylenie_pct": 0.07243793310045404,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 277.1953125
+        },
+        {
+          "wsad": 16384,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 720981.6384314379,
+          "krokow_na_sekunde_mediana": 720461.5898961353,
+          "czas_najkrotszy_s": 1.1362286587245762,
+          "czas_mediana_s": 1.137048819102347,
+          "odchylenie_pct": 0.053641025037363885,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 369.59375
+        }
+      ]
+    },
+    {
+      "kanalow_dodanych": 9,
+      "kanalow": 23,
+      "D": 17767,
+      "D_wzgl": 1.502240635833263,
+      "B_opt_przewidywany": 1211.0530489109021,
+      "B_zmierzony_najlepszy": 8192,
+      "szczyt_krokow_na_sekunde": 1030741.9341787606,
+      "krzywa": [
+        {
+          "wsad": 2048,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 926013.2445578864,
+          "krokow_na_sekunde_mediana": 924594.2209747065,
+          "czas_najkrotszy_s": 0.11058157170191407,
+          "czas_mediana_s": 0.11075128708034754,
+          "odchylenie_pct": 0.8384126785411482,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 69.40234375
+        },
+        {
+          "wsad": 4096,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 966326.5628124585,
+          "krokow_na_sekunde_mediana": 965390.2817514861,
+          "czas_najkrotszy_s": 0.21193663496524096,
+          "czas_mediana_s": 0.2121421811170876,
+          "odchylenie_pct": 0.11314312799098011,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 138.8046875
+        },
+        {
+          "wsad": 6144,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 998403.6722705729,
+          "krokow_na_sekunde_mediana": 998077.3751318896,
+          "czas_najkrotszy_s": 0.30769117595627904,
+          "czas_mediana_s": 0.30779176810756326,
+          "odchylenie_pct": 0.04597879475163641,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 208.20703125
+        },
+        {
+          "wsad": 8192,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 1030741.9341787606,
+          "krokow_na_sekunde_mediana": 1029699.6987868745,
+          "czas_najkrotszy_s": 0.39738365774974227,
+          "czas_mediana_s": 0.39778587920591235,
+          "odchylenie_pct": 0.07095099397935473,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 277.609375
+        },
+        {
+          "wsad": 10240,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 1011400.6262526448,
+          "krokow_na_sekunde_mediana": 1010739.7140894778,
+          "czas_najkrotszy_s": 0.5062286760658026,
+          "czas_mediana_s": 0.5065596937201917,
+          "odchylenie_pct": 0.07124439596771921,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 347.01171875
+        },
+        {
+          "wsad": 12288,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 970788.7546088278,
+          "krokow_na_sekunde_mediana": 969820.8457013983,
+          "czas_najkrotszy_s": 0.632887430023402,
+          "czas_mediana_s": 0.6335190697573125,
+          "odchylenie_pct": 0.07442526987190953,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 416.4140625
+        },
+        {
+          "wsad": 16384,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 615753.3820469471,
+          "krokow_na_sekunde_mediana": 615391.6841700553,
+          "czas_najkrotszy_s": 1.3304027616977692,
+          "czas_mediana_s": 1.3311847089789808,
+          "odchylenie_pct": 0.03459801939482325,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 555.21875
+        }
+      ]
+    },
+    {
+      "kanalow_dodanych": 18,
+      "kanalow": 32,
+      "D": 23707,
+      "D_wzgl": 2.004481271666526,
+      "B_opt_przewidywany": 907.6129210781626,
+      "B_zmierzony_najlepszy": 8192,
+      "szczyt_krokow_na_sekunde": 858999.0410160341,
+      "krzywa": [
+        {
+          "wsad": 2048,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 759996.9274025883,
+          "krokow_na_sekunde_mediana": 757974.9776706517,
+          "czas_najkrotszy_s": 0.13473738683387637,
+          "czas_mediana_s": 0.13509680796414614,
+          "odchylenie_pct": 0.22887833368113744,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 92.60546875
+        },
+        {
+          "wsad": 4096,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 809188.2272578637,
+          "krokow_na_sekunde_mediana": 808198.9833919879,
+          "czas_najkrotszy_s": 0.2530931532382965,
+          "czas_mediana_s": 0.2534029418602586,
+          "odchylenie_pct": 0.08652013647182687,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 185.2109375
+        },
+        {
+          "wsad": 6144,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 837418.9401802714,
+          "krokow_na_sekunde_mediana": 836784.5404888149,
+          "czas_najkrotszy_s": 0.3668414759449661,
+          "czas_mediana_s": 0.3671195930801332,
+          "odchylenie_pct": 0.046820846657092026,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 277.81640625
+        },
+        {
+          "wsad": 8192,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 858999.0410160341,
+          "krokow_na_sekunde_mediana": 858082.916747279,
+          "czas_najkrotszy_s": 0.47683405969291925,
+          "czas_mediana_s": 0.47734314715489745,
+          "odchylenie_pct": 0.09108177712433406,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 370.421875
+        },
+        {
+          "wsad": 10240,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 845626.1322842046,
+          "krokow_na_sekunde_mediana": 844983.7637268399,
+          "czas_najkrotszy_s": 0.6054685167036951,
+          "czas_mediana_s": 0.6059288023971021,
+          "odchylenie_pct": 0.06885367870768348,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 463.02734375
+        },
+        {
+          "wsad": 12288,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 806029.5832583696,
+          "krokow_na_sekunde_mediana": 805119.7015082677,
+          "czas_najkrotszy_s": 0.762254900764674,
+          "czas_mediana_s": 0.7631163401529193,
+          "odchylenie_pct": 0.06387005080255002,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 555.6328125
+        },
+        {
+          "wsad": 16384,
+          "metoda": "benchark",
+          "krokow_na_sekunde": 549951.0839882335,
+          "krokow_na_sekunde_mediana": 549848.7312786492,
+          "czas_najkrotszy_s": 1.4895870266482234,
+          "czas_mediana_s": 1.4898643088527024,
+          "odchylenie_pct": 0.03855881391602514,
+          "powtorzenia": 15,
+          "kroki_w_serii": 50,
+          "zbior_MiB": 740.84375
+        }
+      ]
+    }
+  ]
+}

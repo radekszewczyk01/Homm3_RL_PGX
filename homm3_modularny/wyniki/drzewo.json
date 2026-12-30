@@ -1,0 +1,160 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "d4e84cc54d73",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.178.04"
+    ],
+    "gpu_zegar_sm": [
+      "2550 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "1 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "1372 MiB"
+    ],
+    "czas": "2026-11-23T00:05:06"
+  },
+  "wiersze": [
+    {
+      "wsad": 128,
+      "symulacje": 32,
+      "polityka": "gumbel",
+      "A": 1322,
+      "decyzji_na_sekunde": 1140.2977884297768,
+      "krokow_srodowiska_na_sekunde": 36489.52922975286,
+      "czas_decyzji_s": 0.11225137968237202,
+      "odchylenie_pct": 78.76443824819661,
+      "flopy": 76036272.0,
+      "bajty": 1289319936.0,
+      "jadra": 343,
+      "bajty_tymczasowe": 45372744,
+      "bajtow_na_krawedz_model": 34.02662632375189,
+      "czas_kompilacji_s": 20.63329645525664,
+      "konfiguracja": "odniesienie (III)",
+      "D": 10479,
+      "samodzielnie_krokow_na_sekunde": 105750.71233542054,
+      "spowolnienie_w_drzewie": 2.8981111723741684
+    },
+    {
+      "wsad": 128,
+      "symulacje": 32,
+      "polityka": "gumbel",
+      "A": 1322,
+      "decyzji_na_sekunde": 2534.548425230141,
+      "krokow_srodowiska_na_sekunde": 81105.54960736452,
+      "czas_decyzji_s": 0.05050209288795789,
+      "odchylenie_pct": 0.45872180475653684,
+      "flopy": 76331440.0,
+      "bajty": 1334634752.0,
+      "jadra": 355,
+      "bajty_tymczasowe": 45373048,
+      "bajtow_na_krawedz_model": 35.046293494705,
+      "czas_kompilacji_s": 21.291198268998414,
+      "konfiguracja": "III_II (II+III)",
+      "D": 11827,
+      "samodzielnie_krokow_na_sekunde": 103192.40995425111,
+      "spowolnienie_w_drzewie": 1.2723224298930227
+    },
+    {
+      "wsad": 128,
+      "symulacje": 32,
+      "polityka": "gumbel",
+      "A": 1322,
+      "decyzji_na_sekunde": 2484.824031487984,
+      "krokow_srodowiska_na_sekunde": 79514.36900761549,
+      "czas_decyzji_s": 0.051512702057758965,
+      "odchylenie_pct": 0.7444766085568658,
+      "flopy": 76658112.0,
+      "bajty": 1382329728.0,
+      "jadra": 374,
+      "bajty_tymczasowe": 45374640,
+      "bajtow_na_krawedz_model": 36.07655068078669,
+      "czas_kompilacji_s": 25.32882696809247,
+      "konfiguracja": "III_II_IV (II+III+IV)",
+      "D": 13189,
+      "samodzielnie_krokow_na_sekunde": 102416.37071980105,
+      "spowolnienie_w_drzewie": 1.2880234352358644
+    },
+    {
+      "wsad": 128,
+      "symulacje": 32,
+      "polityka": "gumbel",
+      "A": 1652,
+      "decyzji_na_sekunde": 1878.9061957437755,
+      "krokow_srodowiska_na_sekunde": 60124.998263800815,
+      "czas_decyzji_s": 0.06812474209194382,
+      "odchylenie_pct": 1.5949984226053513,
+      "flopy": 91081056.0,
+      "bajty": 1561898624.0,
+      "jadra": 372,
+      "bajty_tymczasowe": 56695640,
+      "bajtow_na_krawedz_model": 33.05338983050848,
+      "czas_kompilacji_s": 22.41778466803953,
+      "konfiguracja": "I_2 (I+III)",
+      "D": 11487,
+      "samodzielnie_krokow_na_sekunde": 95211.22905844453,
+      "spowolnienie_w_drzewie": 1.5835547909823047
+    },
+    {
+      "wsad": 128,
+      "symulacje": 32,
+      "polityka": "gumbel",
+      "A": 1982,
+      "decyzji_na_sekunde": 1782.0917241581512,
+      "krokow_srodowiska_na_sekunde": 57026.93517306084,
+      "czas_decyzji_s": 0.07182570810740192,
+      "odchylenie_pct": 1.0114581926118835,
+      "flopy": 105836432.0,
+      "bajty": 1816619008.0,
+      "jadra": 394,
+      "bajty_tymczasowe": 68018064,
+      "bajtow_na_krawedz_model": 32.06215943491423,
+      "czas_kompilacji_s": 23.50198339484632,
+      "konfiguracja": "I_4 (I+III)",
+      "D": 11817,
+      "samodzielnie_krokow_na_sekunde": 82564.16939350568,
+      "spowolnienie_w_drzewie": 1.4478100417451238
+    },
+    {
+      "wsad": 128,
+      "symulacje": 32,
+      "polityka": "gumbel",
+      "A": 2642,
+      "decyzji_na_sekunde": 1517.755025096855,
+      "krokow_srodowiska_na_sekunde": 48568.16080309936,
+      "czas_decyzji_s": 0.08433508562544982,
+      "odchylenie_pct": 1.0947736573821687,
+      "flopy": 135617056.0,
+      "bajty": 2422695680.0,
+      "jadra": 432,
+      "bajty_tymczasowe": 90659416,
+      "bajtow_na_krawedz_model": 31.848296744890234,
+      "czas_kompilacji_s": 29.734004072844982,
+      "konfiguracja": "wszystko (I+II+III+IV)",
+      "D": 15187,
+      "samodzielnie_krokow_na_sekunde": 78076.3654202598,
+      "spowolnienie_w_drzewie": 1.6075627351175583
+    }
+  ]
+}

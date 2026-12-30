@@ -1,0 +1,175 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "77323d0a68d2",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.178.04"
+    ],
+    "gpu_zegar_sm": [
+      "2550 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "0 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "346 MiB"
+    ],
+    "czas": "2026-11-22T22:06:51"
+  },
+  "wyniki": {
+    "odniesienie": {
+      "gier": 30,
+      "naruszen": 0,
+      "pierwsze_bledy": [],
+      "srednia_dlugosc": 192.4,
+      "licznik": {
+        "bufow_nalozonych": 0,
+        "bufow_zniesionych": 0,
+        "bufow_niezerowych": 0,
+        "dodatkowych_tur": 0,
+        "czarow_rzuconych": 0,
+        "akcji_czarow": 0,
+        "krokow": 5797,
+        "stosow_z_mechanika": {
+          "oddech": 5,
+          "trojglowy": 4,
+          "dookolny": 0,
+          "wyssanie": 0,
+          "powrot": 0,
+          "podwojny_atak": 16,
+          "bez_kary_zwarcia": 27,
+          "dwuheksowe": 65,
+          "strzelcy": 79,
+          "wielokrotny_kontratak": 4
+        }
+      }
+    },
+    "III_II": {
+      "gier": 30,
+      "naruszen": 0,
+      "pierwsze_bledy": [],
+      "srednia_dlugosc": 196.26666666666668,
+      "licznik": {
+        "bufow_nalozonych": 0,
+        "bufow_zniesionych": 0,
+        "bufow_niezerowych": 3674,
+        "dodatkowych_tur": 0,
+        "czarow_rzuconych": 0,
+        "akcji_czarow": 0,
+        "krokow": 5914,
+        "stosow_z_mechanika": {
+          "oddech": 7,
+          "trojglowy": 2,
+          "dookolny": 0,
+          "wyssanie": 0,
+          "powrot": 0,
+          "podwojny_atak": 14,
+          "bez_kary_zwarcia": 34,
+          "dwuheksowe": 65,
+          "strzelcy": 90,
+          "wielokrotny_kontratak": 3
+        }
+      }
+    },
+    "III_II_IV": {
+      "gier": 30,
+      "naruszen": 0,
+      "pierwsze_bledy": [],
+      "srednia_dlugosc": 187.13333333333333,
+      "licznik": {
+        "bufow_nalozonych": 0,
+        "bufow_zniesionych": 0,
+        "bufow_niezerowych": 4213,
+        "dodatkowych_tur": 170,
+        "czarow_rzuconych": 0,
+        "akcji_czarow": 0,
+        "krokow": 5638,
+        "stosow_z_mechanika": {
+          "oddech": 5,
+          "trojglowy": 3,
+          "dookolny": 0,
+          "wyssanie": 0,
+          "powrot": 0,
+          "podwojny_atak": 10,
+          "bez_kary_zwarcia": 24,
+          "dwuheksowe": 64,
+          "strzelcy": 74,
+          "wielokrotny_kontratak": 6
+        }
+      }
+    },
+    "I_bufy": {
+      "gier": 30,
+      "naruszen": 0,
+      "pierwsze_bledy": [],
+      "srednia_dlugosc": 194.8,
+      "licznik": {
+        "bufow_nalozonych": 263,
+        "bufow_zniesionych": 17,
+        "bufow_niezerowych": 7232,
+        "dodatkowych_tur": 0,
+        "czarow_rzuconych": 303,
+        "akcji_czarow": 303,
+        "krokow": 5870,
+        "stosow_z_mechanika": {
+          "oddech": 3,
+          "trojglowy": 6,
+          "dookolny": 0,
+          "wyssanie": 0,
+          "powrot": 0,
+          "podwojny_atak": 19,
+          "bez_kary_zwarcia": 27,
+          "dwuheksowe": 69,
+          "strzelcy": 73,
+          "wielokrotny_kontratak": 4
+        }
+      }
+    },
+    "wszystko": {
+      "gier": 30,
+      "naruszen": 0,
+      "pierwsze_bledy": [],
+      "srednia_dlugosc": 181.6,
+      "licznik": {
+        "bufow_nalozonych": 98,
+        "bufow_zniesionych": 12,
+        "bufow_niezerowych": 8002,
+        "dodatkowych_tur": 169,
+        "czarow_rzuconych": 211,
+        "akcji_czarow": 211,
+        "krokow": 5470,
+        "stosow_z_mechanika": {
+          "oddech": 8,
+          "trojglowy": 2,
+          "dookolny": 0,
+          "wyssanie": 0,
+          "powrot": 0,
+          "podwojny_atak": 11,
+          "bez_kary_zwarcia": 27,
+          "dwuheksowe": 71,
+          "strzelcy": 75,
+          "wielokrotny_kontratak": 5
+        }
+      }
+    }
+  }
+}

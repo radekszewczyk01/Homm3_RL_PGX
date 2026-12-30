@@ -1,0 +1,530 @@
+[
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 128,
+    "krokow_na_s": 112193.3660465253,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 2.558349609375,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 256,
+    "krokow_na_s": 177300.212151046,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 5.11669921875,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 512,
+    "krokow_na_s": 253352.8259966883,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 10.2333984375,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 768,
+    "krokow_na_s": 297528.5582251927,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 15.35009765625,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 1024,
+    "krokow_na_s": 324709.3521816294,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 20.466796875,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 1536,
+    "krokow_na_s": 346749.2494764139,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 30.7001953125,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 2048,
+    "krokow_na_s": 356986.36478976463,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 40.93359375,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 3072,
+    "krokow_na_s": 208468.20403268063,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 61.400390625,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 4096,
+    "krokow_na_s": 208969.20769341756,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 81.8671875,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 6144,
+    "krokow_na_s": 210304.3490489969,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 122.80078125,
+    "akcji": 1322
+  },
+  {
+    "srodowisko": "nasze (odniesienie)",
+    "wsad": 8192,
+    "krokow_na_s": 210689.9737424229,
+    "D_bajtow": 10479.0,
+    "zbior_roboczy_MiB": 163.734375,
+    "akcji": 1322
+  },
+  {
+    "wsad": 128,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.015392409171909094,
+    "krokow_na_s": 831578.7253992571,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 11.29541015625,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 256,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.02045570220798254,
+    "krokow_na_s": 1251484.7810998135,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 22.5908203125,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 512,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.03549155592918396,
+    "krokow_na_s": 1442596.658826651,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 45.181640625,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 768,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.05769781908020377,
+    "krokow_na_s": 1331072.8416483635,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 67.7724609375,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 1024,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.08065786212682724,
+    "krokow_na_s": 1269560.0565135882,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 90.36328125,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 1536,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.1858268673531711,
+    "krokow_na_s": 826575.8455050383,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 135.544921875,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 2048,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.2620822452008724,
+    "krokow_na_s": 781434.087009715,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 180.7265625,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 3072,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.41163005074486136,
+    "krokow_na_s": 746301.1979910337,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 271.08984375,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 4096,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.5521389162167907,
+    "krokow_na_s": 741842.2936143401,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 361.453125,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 6144,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.776277142111212,
+    "krokow_na_s": 791469.9102552978,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 542.1796875,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 8192,
+    "krokow": 100,
+    "czas_najlepszy_s": 1.0476190550252795,
+    "krokow_na_s": 781963.630835478,
+    "D_bajtow": 46266.0,
+    "zbior_roboczy_MiB": 722.90625,
+    "srodowisko": "chess",
+    "akcji": 4672
+  },
+  {
+    "wsad": 128,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.04168632905930281,
+    "krokow_na_s": 307055.1014888063,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 6.18115234375,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 256,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.04956144513562322,
+    "krokow_na_s": 516530.539614946,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 12.3623046875,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 512,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.06198018603026867,
+    "krokow_na_s": 826070.4473361204,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 24.724609375,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 768,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.07553136488422751,
+    "krokow_na_s": 1016796.1365151685,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 37.0869140625,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 1024,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.09436865476891398,
+    "krokow_na_s": 1085106.0688610305,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 49.44921875,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 1536,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.13273672573268414,
+    "krokow_na_s": 1157177.8582916984,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 74.173828125,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 2048,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.16535105230286717,
+    "krokow_na_s": 1238576.937659131,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 98.8984375,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 3072,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.2606322760693729,
+    "krokow_na_s": 1178672.1300712277,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 148.34765625,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 4096,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.3610927276313305,
+    "krokow_na_s": 1134334.6698972974,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 197.796875,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 6144,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.5351325110532343,
+    "krokow_na_s": 1148126.8420615173,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 296.6953125,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 8192,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.9289614483714104,
+    "krokow_na_s": 881844.9909155688,
+    "D_bajtow": 25318.0,
+    "zbior_roboczy_MiB": 395.59375,
+    "srodowisko": "go_19x19",
+    "akcji": 362
+  },
+  {
+    "wsad": 128,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.12061375379562378,
+    "krokow_na_s": 106123.88386227659,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 3.531005859375,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 256,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.22489805705845356,
+    "krokow_na_s": 113829.35155080628,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 7.06201171875,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 512,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.44128208886832,
+    "krokow_na_s": 116025.55664859139,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 14.1240234375,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 768,
+    "krokow": 100,
+    "czas_najlepszy_s": 1.0152071109041572,
+    "krokow_na_s": 75649.58832055549,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 21.18603515625,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 1024,
+    "krokow": 100,
+    "czas_najlepszy_s": 1.0033147633075714,
+    "krokow_na_s": 102061.68965601949,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 28.248046875,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 1536,
+    "krokow": 100,
+    "czas_najlepszy_s": 1.9902436551637948,
+    "krokow_na_s": 77176.48017692532,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 42.3720703125,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 2048,
+    "krokow": 100,
+    "czas_najlepszy_s": 2.362821313086897,
+    "krokow_na_s": 86676.04226594687,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 56.49609375,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 3072,
+    "krokow": 100,
+    "czas_najlepszy_s": 3.0122772990725935,
+    "krokow_na_s": 101982.64286444656,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 84.744140625,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 4096,
+    "krokow": 100,
+    "czas_najlepszy_s": 4.172758411150426,
+    "krokow_na_s": 98160.48753397004,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 112.9921875,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 6144,
+    "krokow": 100,
+    "czas_najlepszy_s": 6.391770744230598,
+    "krokow_na_s": 96123.59776116433,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 169.48828125,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 8192,
+    "krokow": 100,
+    "czas_najlepszy_s": 8.995095335878432,
+    "krokow_na_s": 91071.85298331245,
+    "D_bajtow": 14463.0,
+    "zbior_roboczy_MiB": 225.984375,
+    "srodowisko": "shogi",
+    "akcji": 2187
+  },
+  {
+    "wsad": 128,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.030003590043634176,
+    "krokow_na_s": 426615.6143776454,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 1.39599609375,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 256,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.0332366949878633,
+    "krokow_na_s": 770233.0213442728,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 2.7919921875,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 512,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.03669993672519922,
+    "krokow_na_s": 1395097.7731480561,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 5.583984375,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 768,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.03891703812405467,
+    "krokow_na_s": 1973428.7012076036,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 8.3759765625,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 1024,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.041391379199922085,
+    "krokow_na_s": 2473945.1059459443,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 11.16796875,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 1536,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.045455520041286945,
+    "krokow_na_s": 3379127.548436057,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 16.751953125,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 2048,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.048666683956980705,
+    "krokow_na_s": 4208217.682984823,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 22.3359375,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 3072,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.055457504000514746,
+    "krokow_na_s": 5539376.600813997,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 33.50390625,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 4096,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.06043914379552007,
+    "krokow_na_s": 6777064.899955793,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 44.671875,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 6144,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.08805650798603892,
+    "krokow_na_s": 6977337.78061482,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 67.0078125,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  },
+  {
+    "wsad": 8192,
+    "krokow": 100,
+    "czas_najlepszy_s": 0.10851700883358717,
+    "krokow_na_s": 7549047.000145924,
+    "D_bajtow": 5718.0,
+    "zbior_roboczy_MiB": 89.34375,
+    "srodowisko": "go_9x9",
+    "akcji": 82
+  }
+]

@@ -1,0 +1,31 @@
+% ------------------------------------------------------------------------
+%  WYGENEROWANE z wyniki/akcje.json
+%  przez narzedzia/tabele_tex.py, 2026-11-23
+%  NIE EDYTUJ RECZNIE - przegeneruj po kazdej zmianie pomiarow.
+%  zaplecze: gpu
+%  urzadzenia: ['cuda:0']
+%  wersja JAX: 0.6.2
+%  pula stworow: /work/data/homm3_static_lut.npy
+%  stworow w puli: 101
+%  PULA AWARYJNA: False
+%  poprawki w puli: []
+% ------------------------------------------------------------------------
+\begin{table}[t]
+  \centering
+  \caption{Nominal against legal action count.}
+  \label{tab:akcje}
+  \begin{tabular}{lrrrrrr}
+    \toprule
+    configuration & $\nact$ & mean & median & p95 & \% of $\nact$ & episode \\
+    \midrule
+    reference & 1\,322 & 66.85 & 62 & 124 & 0.00 & 62.5 \\
+    odniesienie (losowy) & 1\,322 & 80.17 & 75 & 146 & 0.00 & 4~266.7 \\
+    class I (4 spells) & 1\,982 & 77.39 & 73 & 138 & 0.00 & 59.8 \\
+    I\_4 (losowy) & 1\,982 & 83.30 & 79 & 150 & 0.00 & 1~861.8 \\
+    all classes & 2\,642 & 92.94 & 89 & 168 & 0.00 & 61.8 \\
+    wszystko (losowy) & 2\,642 & 89.95 & 84 & 168 & 0.00 & 3~250.8 \\
+    \bottomrule
+  \end{tabular}
+  \\[2pt]
+  \footnotesize The nominal action space grows faster than the number of legal actions, so the fraction of the fixed-shape buffer that carries information falls as mechanics are added.
+\end{table}

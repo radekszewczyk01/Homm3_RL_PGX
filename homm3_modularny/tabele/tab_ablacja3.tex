@@ -1,0 +1,37 @@
+% ------------------------------------------------------------------------
+%  WYGENEROWANE z wyniki/ablacja3.json
+%  przez narzedzia/tabele_tex.py, 2026-11-23
+%  NIE EDYTUJ RECZNIE - przegeneruj po kazdej zmianie pomiarow.
+%  zaplecze: gpu
+%  urzadzenia: ['cuda:0']
+%  wersja JAX: 0.6.2
+%  pula stworow: /work/data/homm3_static_lut.npy
+%  stworow w puli: 101
+%  PULA AWARYJNA: False
+%  poprawki w puli: []
+% ------------------------------------------------------------------------
+\begin{table}[t]
+  \centering
+  \caption{Cost of each class~III mechanic, measured by removing it from the compiled program.}
+  \label{tab:ablacja3}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    configuration & $\Delta$ flops [\%] & $\Delta$ bytes [\%] & kernels & buffers & $\Delta$ steps/s [\%] \\
+    \midrule
+    \textbf{reference (all class III)} & \textbf{141\,754} & \textbf{472\,478} & \textbf{196} & \textbf{58\,390\,136} & \textbf{356\,914} \\
+    without breath attack & $-0.02$ & $-0.08$ & $-1$ & $0.00$ & $+0.18$ \\
+    without three-headed attack & $+0.08$ & $-0.15$ & $-2$ & $-0.19$ & $+0.02$ \\
+    without all-around attack & $-0.03$ & $-1.03$ & $-13$ & $0.00$ & $+0.19$ \\
+    without life drain & $-0.23$ & $-0.64$ & $-9$ & $-0.40$ & $+1.02$ \\
+    without return after strike & $-1.61$ & $-0.75$ & $-9$ & $-0.39$ & $+0.22$ \\
+    without double attack & $-1.60$ & $-0.72$ & $-14$ & $-0.39$ & $+0.16$ \\
+    without melee penalty & $-0.01$ & $-0.02$ & $+0$ & $0.00$ & $-0.08$ \\
+    without multiple retaliation & $0.00$ & $0.00$ & $+0$ & $0.00$ & $-0.40$ \\
+    without penalty-cancelling ability & $-0.01$ & $-0.01$ & $+0$ & $0.00$ & $-0.19$ \\
+    without all multi-target mechanics & $-2.28$ & $-3.40$ & $-35$ & $-0.21$ & $+3.86$ \\
+    bare core (no class III) & $-5.78$ & $-5.57$ & $-69$ & $-0.43$ & $+4.39$ \\
+    \bottomrule
+  \end{tabular}
+  \\[2pt]
+  \footnotesize First row: absolute values for the full configuration at $B = 2048$. Remaining rows: change relative to it when the named mechanic is removed from the compiled program. Operation, byte and kernel counts are deterministic properties of the compilation and are not comparable across batch sizes.
+\end{table}

@@ -1,0 +1,30 @@
+% ------------------------------------------------------------------------
+%  WYGENEROWANE z wyniki/narastanie.json
+%  przez narzedzia/tabele_tex.py, 2026-11-23
+%  NIE EDYTUJ RECZNIE - przegeneruj po kazdej zmianie pomiarow.
+%  zaplecze: gpu
+%  urzadzenia: ['cuda:0']
+%  wersja JAX: 0.6.2
+%  pula stworow: /work/data/homm3_static_lut.npy
+%  stworow w puli: 101
+%  PULA AWARYJNA: False
+%  poprawki w puli: []
+% ------------------------------------------------------------------------
+\begin{table}[t]
+  \centering
+  \caption{Cumulative cost of adding mechanic classes.}
+  \label{tab:narastanie}
+  \begin{tabular}{lrrrrrr}
+    \toprule
+    configuration & $\nact$ & $\nstate$ [B] & flops/step & bytes/step & kernels & steps/s \\
+    \midrule
+    rdzen (rdzen) & 1\,322 & 10\,479 & 133\,555 & 446\,160 & 127 & 373\,681 \\
+    III (III) & 1\,322 & 10\,479 & 141\,754 & 472\,478 & 196 & 356\,857 \\
+    III\_II (II+III) & 1\,322 & 11\,827 & 143\,898 & 591\,570 & 200 & 347\,911 \\
+    III\_II\_IV (II+III+IV) & 1\,322 & 13\,189 & 146\,846 & 732\,497 & 213 & 339\,997 \\
+    wszystko (I+II+III+IV) & 2\,642 & 15\,187 & 156\,311 & 875\,824 & 264 & 313\,023 \\
+    \bottomrule
+  \end{tabular}
+  \\[2pt]
+  \footnotesize From the bare core to the full configuration, bytes moved per step grow by a factor of 1.96 while operations grow by only 1.17: the cost of expressing more of the game is predominantly memory traffic.
+\end{table}

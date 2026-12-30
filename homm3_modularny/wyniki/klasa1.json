@@ -1,0 +1,151 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "d4e84cc54d73",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.178.04"
+    ],
+    "gpu_zegar_sm": [
+      "2550 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "0 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "4482 MiB"
+    ],
+    "czas": "2026-11-23T00:10:38"
+  },
+  "wsad": 1024,
+  "wiersze": [
+    {
+      "wsad": 1024,
+      "flopy_na_krok": 142409.65625,
+      "bajty_na_krok": 473691.8125,
+      "jadra": 192,
+      "linii_hlo": 12217,
+      "bajty_argumentow": 2624512,
+      "bajty_wyjscia": 10730872,
+      "bajty_tymczasowe": 29076600,
+      "bajty_tymczasowe_na_krok": 28395.1171875,
+      "czas_kompilacji_s": 13.139155365061015,
+      "czarow": 0,
+      "D": 10479,
+      "A": 1322,
+      "A_wzgl": 1.0,
+      "bajtow_na_krawedz": 34.02662632375189,
+      "bajtow_drzewa_na_wsad_MB": 6.7924632,
+      "B_max_drzewa": 883.3319847798365,
+      "B_opt": 2053.3237446321214,
+      "decyzji_na_sekunde": 136.32350051579127,
+      "bajty_drzewa": 5568386560.0
+    },
+    {
+      "wsad": 1024,
+      "flopy_na_krok": 146350.6875,
+      "bajty_na_krok": 537714.25,
+      "jadra": 203,
+      "linii_hlo": 13083,
+      "bajty_argumentow": 2811904,
+      "bajty_wyjscia": 11594104,
+      "bajty_tymczasowe": 29763192,
+      "bajty_tymczasowe_na_krok": 29065.6171875,
+      "czas_kompilacji_s": 14.307396854739636,
+      "czarow": 1,
+      "D": 11322,
+      "A": 1487,
+      "A_wzgl": 1.1248108925869895,
+      "bajtow_na_krawedz": 33.71398789509079,
+      "bajtow_drzewa_na_wsad_MB": 7.5700377,
+      "B_max_drzewa": 792.5984305203658,
+      "B_opt": 1900.4398092209856,
+      "decyzji_na_sekunde": 124.19455491981839,
+      "bajty_drzewa": 6207443968.0
+    },
+    {
+      "wsad": 1024,
+      "flopy_na_krok": 146296.703125,
+      "bajty_na_krok": 541586.5,
+      "jadra": 211,
+      "linii_hlo": 13368,
+      "bajty_argumentow": 2980864,
+      "bajty_wyjscia": 11763064,
+      "bajty_tymczasowe": 29265272,
+      "bajty_tymczasowe_na_krok": 28579.3671875,
+      "czas_kompilacji_s": 14.59973205672577,
+      "czarow": 2,
+      "D": 11487,
+      "A": 1652,
+      "A_wzgl": 1.2496217851739788,
+      "bajtow_na_krawedz": 33.05338983050848,
+      "bajtow_drzewa_na_wsad_MB": 8.2452342,
+      "B_max_drzewa": 727.6930957279538,
+      "B_opt": 1873.14177069731,
+      "decyzji_na_sekunde": 99.95530566389098,
+      "bajty_drzewa": 6775611392.0
+    },
+    {
+      "wsad": 1024,
+      "flopy_na_krok": 147976.734375,
+      "bajty_na_krok": 550634.75,
+      "jadra": 228,
+      "linii_hlo": 14052,
+      "bajty_argumentow": 3149824,
+      "bajty_wyjscia": 11932024,
+      "bajty_tymczasowe": 29267064,
+      "bajty_tymczasowe_na_krok": 28581.1171875,
+      "czas_kompilacji_s": 15.317720905411988,
+      "czarow": 3,
+      "D": 11652,
+      "A": 1817,
+      "A_wzgl": 1.3744326777609683,
+      "bajtow_na_krawedz": 32.51276829939461,
+      "bajtow_drzewa_na_wsad_MB": 8.9204307,
+      "B_max_drzewa": 672.6132629448036,
+      "B_opt": 1846.6168486096808,
+      "decyzji_na_sekunde": 103.59990042057126,
+      "bajty_drzewa": 7343454208.0
+    },
+    {
+      "wsad": 1024,
+      "flopy_na_krok": 148494.765625,
+      "bajty_na_krok": 554259.0,
+      "jadra": 238,
+      "linii_hlo": 14132,
+      "bajty_argumentow": 3318784,
+      "bajty_wyjscia": 12100984,
+      "bajty_tymczasowe": 29264272,
+      "bajty_tymczasowe_na_krok": 28578.390625,
+      "czas_kompilacji_s": 15.867378203663975,
+      "czarow": 4,
+      "D": 11817,
+      "A": 1982,
+      "A_wzgl": 1.4992435703479576,
+      "bajtow_na_krawedz": 32.06215943491423,
+      "bajtow_drzewa_na_wsad_MB": 9.5956272,
+      "B_max_drzewa": 625.2848172342502,
+      "B_opt": 1820.8326580350342,
+      "decyzji_na_sekunde": 98.8108499871981,
+      "bajty_drzewa": 7911608320.0
+    }
+  ]
+}

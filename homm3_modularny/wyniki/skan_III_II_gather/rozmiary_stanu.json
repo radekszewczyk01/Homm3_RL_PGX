@@ -1,0 +1,26 @@
+[
+  {
+    "preset": "III_II",
+    "kanalow_dodanych": 0,
+    "kanalow": 14,
+    "D": 11827,
+    "A": 1322,
+    "B_opt": 1819.2931022237253
+  },
+  {
+    "preset": "III_II",
+    "kanalow_dodanych": 9,
+    "kanalow": 23,
+    "D": 17767,
+    "A": 1322,
+    "B_opt": 1211.0530489109021
+  },
+  {
+    "preset": "III_II",
+    "kanalow_dodanych": 18,
+    "kanalow": 32,
+    "D": 23707,
+    "A": 1322,
+    "B_opt": 907.6129210781626
+  }
+]

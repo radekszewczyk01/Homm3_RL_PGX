@@ -1,0 +1,166 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "25f0db4b585f",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.178.04"
+    ],
+    "gpu_zegar_sm": [
+      "2670 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "0 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "826 MiB"
+    ],
+    "czas": "2026-11-22T22:14:50"
+  },
+  "wiersze": [
+    {
+      "wsad": 2048,
+      "flopy_na_krok": 141754.1875,
+      "bajty_na_krok": 472477.75,
+      "jadra": 196,
+      "linii_hlo": 11902,
+      "bajty_argumentow": 5249024,
+      "bajty_wyjscia": 21461368,
+      "bajty_tymczasowe": 58390136,
+      "bajty_tymczasowe_na_krok": 28510.80859375,
+      "czas_kompilacji_s": 13.235012197867036,
+      "warianty": "macierz (jak w pracy)",
+      "D": 10479,
+      "B_najlepszy": 2048,
+      "szczyt": 359229.4021010346
+    },
+    {
+      "wsad": 2048,
+      "flopy_na_krok": 42754.18359375,
+      "bajty_na_krok": 456272.0,
+      "jadra": 195,
+      "linii_hlo": 11897,
+      "bajty_argumentow": 5249024,
+      "bajty_wyjscia": 21461368,
+      "bajty_tymczasowe": 7675000,
+      "bajty_tymczasowe_na_krok": 3747.55859375,
+      "czas_kompilacji_s": 14.117326973937452,
+      "warianty": "odczyt sasiadow",
+      "D": 10479,
+      "B_najlepszy": 8192,
+      "szczyt": 1509609.7680124
+    }
+  ],
+  "krzywe": {
+    "macierz (jak w pracy)": [
+      {
+        "wsad": 1024,
+        "metoda": "benchark",
+        "krokow_na_sekunde": 325254.2013748721,
+        "krokow_na_sekunde_mediana": 323286.6351269464,
+        "czas_najkrotszy_s": 0.15741533786058426,
+        "czas_mediana_s": 0.15837338892742991,
+        "odchylenie_pct": 0.35725396646212104,
+        "powtorzenia": 5,
+        "kroki_w_serii": 50
+      },
+      {
+        "wsad": 2048,
+        "metoda": "benchark",
+        "krokow_na_sekunde": 359229.4021010346,
+        "krokow_na_sekunde_mediana": 358483.962925234,
+        "czas_najkrotszy_s": 0.2850546180270612,
+        "czas_mediana_s": 0.2856473666615784,
+        "odchylenie_pct": 0.43296891846492885,
+        "powtorzenia": 5,
+        "kroki_w_serii": 50
+      },
+      {
+        "wsad": 4096,
+        "metoda": "benchark",
+        "krokow_na_sekunde": 209026.11665801003,
+        "krokow_na_sekunde_mediana": 209013.2880724011,
+        "czas_najkrotszy_s": 0.9797818725928664,
+        "czas_mediana_s": 0.9798420085571706,
+        "odchylenie_pct": 0.038504295425895,
+        "powtorzenia": 5,
+        "kroki_w_serii": 50
+      },
+      {
+        "wsad": 8192,
+        "metoda": "benchark",
+        "krokow_na_sekunde": 210770.7189345301,
+        "krokow_na_sekunde_mediana": 210663.3336706338,
+        "czas_najkrotszy_s": 1.9433439429849386,
+        "czas_mediana_s": 1.9443345591425896,
+        "odchylenie_pct": 0.0283577462430516,
+        "powtorzenia": 5,
+        "kroki_w_serii": 50
+      }
+    ],
+    "odczyt sasiadow": [
+      {
+        "wsad": 1024,
+        "metoda": "benchark",
+        "krokow_na_sekunde": 856809.7657170232,
+        "krokow_na_sekunde_mediana": 817290.6908906241,
+        "czas_najkrotszy_s": 0.05975655512884259,
+        "czas_mediana_s": 0.06264600902795792,
+        "odchylenie_pct": 2.2086138715628083,
+        "powtorzenia": 5,
+        "kroki_w_serii": 50
+      },
+      {
+        "wsad": 2048,
+        "metoda": "benchark",
+        "krokow_na_sekunde": 1298072.923130965,
+        "krokow_na_sekunde_mediana": 1291819.143656095,
+        "czas_najkrotszy_s": 0.07888616900891066,
+        "czas_mediana_s": 0.07926806202158332,
+        "odchylenie_pct": 2.0894613781343647,
+        "powtorzenia": 5,
+        "kroki_w_serii": 50
+      },
+      {
+        "wsad": 4096,
+        "metoda": "benchark",
+        "krokow_na_sekunde": 1419995.6503984951,
+        "krokow_na_sekunde_mediana": 1415529.6160453213,
+        "czas_najkrotszy_s": 0.14422579389065504,
+        "czas_mediana_s": 0.14468083018437028,
+        "odchylenie_pct": 1.4821355237584954,
+        "powtorzenia": 5,
+        "kroki_w_serii": 50
+      },
+      {
+        "wsad": 8192,
+        "metoda": "benchark",
+        "krokow_na_sekunde": 1509609.7680124,
+        "krokow_na_sekunde_mediana": 1507086.465823887,
+        "czas_najkrotszy_s": 0.271328398026526,
+        "czas_mediana_s": 0.27178268088027835,
+        "odchylenie_pct": 0.08810419708644843,
+        "powtorzenia": 5,
+        "kroki_w_serii": 50
+      }
+    ]
+  }
+}

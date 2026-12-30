@@ -1,0 +1,61 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "01ddad53001f",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.178.04"
+    ],
+    "gpu_zegar_sm": [
+      "2655 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "42 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "586 MiB"
+    ],
+    "czas": "2026-11-22T22:17:25"
+  },
+  "wiersze": [
+    {
+      "wsad": 1024,
+      "ze_wznawianiem": 323865.7123320376,
+      "bez_wznawiania": 586038.0351963739,
+      "narzut": 1.8095093518129166,
+      "odchylenie_pct": 0.6303592247032642
+    },
+    {
+      "wsad": 2048,
+      "ze_wznawianiem": 358255.7513730988,
+      "bez_wznawiania": 683366.3207306534,
+      "narzut": 1.9074817867165912,
+      "odchylenie_pct": 0.6632325133983505
+    },
+    {
+      "wsad": 4096,
+      "ze_wznawianiem": 209023.10320302873,
+      "bez_wznawiania": 412715.1666644082,
+      "narzut": 1.9744954521296574,
+      "odchylenie_pct": 0.06996542925806203
+    }
+  ]
+}

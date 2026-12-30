@@ -1,0 +1,23 @@
+% ------------------------------------------------------------------------
+%  WYGENEROWANE z wyniki/porownanie_pgx.json
+%  przez narzedzia/tabele_tex.py, 2026-11-23
+%  NIE EDYTUJ RECZNIE - przegeneruj po kazdej zmianie pomiarow.
+% ------------------------------------------------------------------------
+\begin{table}[t]
+  \centering
+  \caption{The residency rule across independent environments on one device.}
+  \label{tab:pgx}
+  \begin{tabular}{lrrrrrr}
+    \toprule
+    environment & $\nact$ & $\nstate$ [B] & $B^{\star}$ & predicted & steps/s & $2B^{\star}\nstate / C_{L2}$ \\
+    \midrule
+    nasze (odniesienie) & 1\,322 & 10\,479 & 2\,048 & 2\,053 & 356\,986 & 0.569 \\
+    chess & 4\,672 & 46\,266 & 512 & 465 & 1\,442\,597 & 0.628 \\
+    go\_19x19 & 362 & 25\,318 & 2\,048 & 850 & 1\,238\,577 & 1.374 \\
+    shogi & 2\,187 & 14\,463 & 512 & 1\,488 & 116\,026 & 0.196 \\
+    go\_9x9 & 82 & 5\,718 & 8\,192 & 3\,763 & 7\,549\,047 & 1.241 \\
+    \bottomrule
+  \end{tabular}
+  \\[2pt]
+  \footnotesize All environments measured on the same accelerator with the same harness. $B^{\star}$ is the measured throughput optimum over the sweep; the predicted column applies Eq.~(\ref{eq:design-rule}). A measured optimum at the edge of the sweep is a lower bound, not an optimum.
+\end{table}

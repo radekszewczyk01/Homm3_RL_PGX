@@ -1,0 +1,92 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "a27046d83d23",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.178.04"
+    ],
+    "gpu_zegar_sm": [
+      "2550 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "0 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "572 MiB"
+    ],
+    "czas": "2026-11-22T23:04:36"
+  },
+  "sprawdzenia": [
+    {
+      "nazwa": "rozmiar stanu D [B]",
+      "mamy": 10479.0,
+      "oczekiwane": 10479.0,
+      "zgoda": true
+    },
+    {
+      "nazwa": "przestrzen akcji |A|",
+      "mamy": 1322.0,
+      "oczekiwane": 1322.0,
+      "zgoda": true
+    },
+    {
+      "nazwa": "kanalow obserwacji",
+      "mamy": 12.0,
+      "oczekiwane": 12.0,
+      "zgoda": true
+    },
+    {
+      "nazwa": "bajtow na krawedz",
+      "mamy": 34.02662632375189,
+      "oczekiwane": 34.0,
+      "zgoda": true
+    },
+    {
+      "nazwa": "B_max przy 6 GB, N=150",
+      "mamy": 883.3319847798365,
+      "oczekiwane": 884.0,
+      "zgoda": true
+    }
+  ],
+  "gry": {
+    "gier": 30,
+    "naruszen": 0,
+    "pierwsze_bledy": [],
+    "srednia_dlugosc": 192.4,
+    "licznik": null
+  },
+  "przepustowosc": {
+    "wsad": 2048,
+    "metoda": "benchark",
+    "krokow_na_sekunde": 358040.30788379454,
+    "krokow_na_sekunde_mediana": 356168.82769917353,
+    "czas_najkrotszy_s": 0.28600131813436747,
+    "czas_mediana_s": 0.2875041048973799,
+    "odchylenie_pct": 0.29577425501574445,
+    "powtorzenia": 8,
+    "kroki_w_serii": 50,
+    "stosunek_do_pracy": 0.9650396022861708,
+    "krokow": 50,
+    "zgoda": true
+  },
+  "ok": true
+}

@@ -1,0 +1,80 @@
+{
+  "otoczenie": {
+    "pula_zrodlo": "/work/data/homm3_static_lut.npy",
+    "pula_awaryjna": false,
+    "pula_poprawki": [],
+    "pula_stworow": 101,
+    "pula_max_szybkosc": 13,
+    "host": "d4e84cc54d73",
+    "python": "3.10.12",
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "zaplecze": "gpu",
+    "urzadzenia": [
+      "cuda:0"
+    ],
+    "CUDA_VISIBLE_DEVICES": "0",
+    "XLA_FLAGS": "",
+    "gpu_nazwa": [
+      "NVIDIA RTX 5000 Ada Generation"
+    ],
+    "gpu_sterownik": [
+      "580.178.04"
+    ],
+    "gpu_zegar_sm": [
+      "2550 MHz"
+    ],
+    "gpu_zegar_sm_max": [
+      "3105 MHz"
+    ],
+    "gpu_obciazenie": [
+      "0 %"
+    ],
+    "gpu_pamiec_zajeta": [
+      "1372 MiB"
+    ],
+    "czas": "2026-11-23T00:13:01"
+  },
+  "wiersze": [
+    {
+      "wsad": 128,
+      "symulacje": 32,
+      "polityka": "muzero",
+      "A": 1322,
+      "decyzji_na_sekunde": 977.6685181112765,
+      "krokow_srodowiska_na_sekunde": 31285.39257956085,
+      "czas_decyzji_s": 0.1309237206975619,
+      "odchylenie_pct": 64.92429543925397,
+      "flopy": 461389696.0,
+      "bajty": 1338067968.0,
+      "jadra": 360,
+      "bajty_tymczasowe": 44700488,
+      "bajtow_na_krawedz_model": 34.02662632375189,
+      "czas_kompilacji_s": 21.38956271717325,
+      "konfiguracja": "odniesienie (III)",
+      "D": 10479,
+      "samodzielnie_krokow_na_sekunde": 104888.50750751849,
+      "spowolnienie_w_drzewie": 3.352635171215448
+    },
+    {
+      "wsad": 128,
+      "symulacje": 32,
+      "polityka": "muzero",
+      "A": 1982,
+      "decyzji_na_sekunde": 956.6646354078463,
+      "krokow_srodowiska_na_sekunde": 30613.26833305108,
+      "czas_decyzji_s": 0.1337981934969624,
+      "odchylenie_pct": 4.2306883555473895,
+      "flopy": 683553152.0,
+      "bajty": 1921919616.0,
+      "jadra": 414,
+      "bajty_tymczasowe": 67008656,
+      "bajtow_na_krawedz_model": 32.06215943491423,
+      "czas_kompilacji_s": 24.299521242734045,
+      "konfiguracja": "I_4 (I+III)",
+      "D": 11817,
+      "samodzielnie_krokow_na_sekunde": 79785.9124441051,
+      "spowolnienie_w_drzewie": 2.6062526737129086
+    }
+  ]
+}
