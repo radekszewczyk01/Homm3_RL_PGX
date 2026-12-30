@@ -24,11 +24,11 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 | | 1, 2, 3 karty | `P/bench_{1,2,3}gpu_v3.json` | `src/benchark.py` |
 | | reimplementacja: 358040 (8 powtorzen), prog w 1,6% | `W/zgodnosc.json`, `W/skan_odniesienie/` | `eksperymenty.py zgodnosc --czas` |
 | Testing the Scaling (`l2_walidacja`) | optimum 2048 / 8192 przy trzech D | `W/klasa2.json`, `W/klasa2_gather.json` | `eksperymenty.py klasa2` |
-| | trafienia, progi, slad F | `W/skan_*/rezydencja.json` | `uruchom/04_liczniki_l2.sh`, `narzedzia/analiza_progu.py` |
+| | trafienia, progi, slad F, udzialy jader | `W/skan_*/rezydencja.json`, surowe `W/skan_*/liczniki_k*/` | `uruchom/04_liczniki_l2.sh`, `narzedzia/analiza_progu.py` |
 | | scratch kompilatora | pole `bajty_tymczasowe_na_krok` w `W/*.json` | - |
 | | Pgx (4 srodowiska + nasze) | `W/porownanie_pgx.json`, `W/skan_pgx_chess/` | `narzedzia/porownanie_pgx.py`, `uruchom/05_liczniki_pgx.sh` |
 | Dense Formulation (`zasieg`) | operacje, bajty, scratch, szczyty z jednej sesji (4,20x) | `W/zasieg.json` | `eksperymenty.py zasieg` |
-| | 4,22x, 3,63x, plato do 11264, rozrzut 10,1% | **BRAK W REPO**, patrz nizej | `uruchom/02_czasowe.sh` |
+| | 4,13x, 3,62x, plato 6144-11264, Fig. 4 | `pomiary/zasieg_gesty/20261230-172058/` | `eksperymenty.py [--gather] klasa2 --preset odniesienie`, `narzedzia/wykres_zasiegu.py` |
 | | operacje z wszystkimi obiegami, ok. 10x mniej | wyliczenie nizej, `pomiary/koszt_petli/zasieg.jsonl` | `narzedzia/koszt_petli.py` |
 | Cost of Tree Search (`drzewo`) | 262275 -> 3433 / 15897 (z siecia) | `P/bench_moc-czysta_v3.json` | `src/benchark.py` |
 | | N^2,40 i N^2,24 (B = 256, N = 50-600) | `P/bench_wykladnik_v3.json`, pole `sims_sweep` | `src/benchark.py` |
@@ -47,11 +47,10 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 
 ## Czego w repo nie ma
 
-- `klasa2_odniesienie.json` i `klasa2_odniesienie_gather.json`: gesty skan
-  (357903 przy 2048, 1508937 przy 8192, co 1024, 15 powtorzen). Stad pochodza
-  4,22x, plato do 11264 i rozrzut 10,1% oraz `fig_zasieg_krzywe`. Trzeba je
-  skopiowac z serwera (`homm3_modularny/wyniki/`).
-- Surowe CSV z `ncu` dla `W/skan_*`; w repo sa tylko przetworzone JSON-y.
+- Wczesniejszy gesty skan (`klasa2_odniesienie*.json`, 4,22x) zaginal i zostal
+  zastapiony przez `pomiary/zasieg_gesty/20261230-172058/`. Nowy skan potwierdza
+  szczyty i plato, ale NIE odtwarza rozrzutu 10,1% przy B = 12288 (0,05%), wiec
+  twierdzenie o dwoch rezimach usunieto z artykulu.
 - Surowy pomiar kosztu operacji deterministycznych.
 
 ## Pulapki przy czytaniu danych
@@ -72,8 +71,9 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 4. **Dwa silniki.** `P/` i `L/` to silnik monolityczny (szczyt 371011),
    `W/` to modularny (358040). Oba gesty, chyba ze nazwa ma `gather`.
 5. **Powtorzenia** roznia sie miedzy plikami (5, 7, 8 lub 15; `sims_sweep` 2).
-   Zegar SM zapisany w `otoczenie`: 2550-2670 MHz, nie zawsze 2550.
-   Sterownik: 580.178.04 w `W/`, 580.173.02 w `P/`.
+   Zegar SM zapisany w `otoczenie`: 2550-2700 MHz, nie zawsze 2550.
+   Sterownik: 580.178.04 w `W/`, 580.173.02 w `P/`,
+   580.196.11 w `pomiary/zasieg_gesty/`.
 
 6. **`pomiary/koszt_petli/`** policzono lokalnie (RTX 4060 Laptop, JAX 0.10.2),
    a nie na serwerze, wiec wartosci z petlami liczonymi raz roznia sie o ulamek

@@ -146,17 +146,17 @@ def rysuj_prog(punkty, wyjscie):
     fig, ax = plt.subplots(figsize=(5.4, 3.4))
     D = [p["D"] / 1000 for p in punkty]
     ax.plot(D, [p["B_model"] for p in punkty], "k--", linewidth=1.3,
-            label="$B_{\\mathrm{opt}} = C_{\\mathrm{eff}}/2D$")
+            label="$B_{\\mathrm{opt}} = C_{\\mathrm{eff}}/2D$ (predicted)")
     zm = [p for p in punkty if p.get("B_polowiczny")]
     if zm:
         ax.plot([p["D"] / 1000 for p in zm],
                 [p["B_polowiczny"] for p in zm], "o-", color=KOLORY[0],
-                linewidth=1.6, markersize=5, label="punkt 50\\% trafien")
+                linewidth=1.6, markersize=5, label="50% L2 hit rate (measured)")
     kl = [p for p in punkty if p.get("B_kolano")]
     if kl:
         ax.plot([p["D"] / 1000 for p in kl], [p["B_kolano"] for p in kl],
                 "s-", color=KOLORY[1], linewidth=1.6, markersize=5,
-                label="ostatni punkt pelnej rezydencji")
+                label="last batch at full residency (measured)")
     ax.set_xlabel("State size $D$ [kB]")
     ax.set_ylabel("Batch size $B$")
     ax.grid(True, linewidth=0.4, alpha=0.5)
