@@ -1,6 +1,6 @@
 # Mapa eksperymentow: sekcja artykulu -> plik danych -> skrypt
 
-Uzupelnia tabele z `README.md`. Stan weryfikacji: 2026-12-30, kazda liczba
+Uzupelnia tabele z `README.md`. Stan weryfikacji: 2026-12-31, kazda liczba
 z artykulu ICCS 2027 porownana z surowymi danymi.
 
 Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
@@ -13,10 +13,11 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 | Environment (`srodowisko`) | D = 10479 B, 1322 / 2642 akcji, 12 kanalow | `W/zgodnosc.json`, `W/narastanie.json` | `eksperymenty.py zgodnosc` |
 | | 68 testow, w tym 246 masek zasiegu bez roznic | stdout | `homm3_modularny/test_mechanik.py` |
 | | 200 rolloutow bez naruszen; ktorych mechanik nikt w puli nie ma | stdout | `homm3_modularny/narzedzia/zlap_naruszenie.py --preset wszystko --gier 200` |
-| Cost of a Mechanic (`koszt`) | tabela ablacji, 4,4% przepustowosci | `W/ablacja3.json` | `eksperymenty.py ablacja3 --czas` |
-| | 192 / 196 jader przy B = 1024 / 2048 | `W/klasa1.json` (0 czarow), `W/ablacja3.json` | `eksperymenty.py klasa1` |
-| | 1,96x bajtow, 1,17x operacji, 373681 -> 313023 | `W/narastanie.json` | `eksperymenty.py narastanie --czas` |
-| | liderzy ablacji po rozwinieciu petli | `pomiary/koszt_petli/` | `homm3_modularny/narzedzia/koszt_petli.py` |
+| Cost of a Mechanic (`koszt`) | Table 1, kolumna dense B = 2048: koszt klas w ms, 313023 krokow/s | `W/narastanie.json` | `eksperymenty.py narastanie --czas` |
+| | Table 1, kolumny indexed B = 2048 i 8192; 837263 i 1032788 krokow/s | `W/klasy_gather_20261231-131935_B2048/`, `W/klasy_gather_20261231-131935_B8192/` | `eksperymenty.py narastanie --gather --czas --wsad B --powtorzenia 15` |
+| | udzial regul 16 / 47 / 37%, ok. 4,2 ms zysku z fali (wiersz III: 5,74 - 1,55 ms) | te same trzy pliki | - |
+| | pojedyncze mechaniki -0,40 do +1,02%, wszystkie dziewiec 4,4%, liderzy operacji i bajtow | `W/ablacja3.json` | `eksperymenty.py ablacja3 --czas` |
+| | liderzy ablacji po rozwinieciu petli (sprawdzenie, liczb nie ma w artykule) | `pomiary/koszt_petli/` | `homm3_modularny/narzedzia/koszt_petli.py` |
 | Throughput Cliff (`l2`) | szczyt 371011, spadek 1,78x | `P/bench_prog-fine_v3.json`, `P/bench_prog_v3.json` | `src/benchark.py` |
 | | sigmoida L2: 99,91 -> 27,86%, srodek 2447, 83% pasma | `L/liczniki_s/` | `narzedzia/sweep2.sh`, `sweep3.sh`, `wykresy_l2.py` |
 | | stale 23,2 +- 0,2% przy plukaniu cache | `L/liczniki/` | jw. |
@@ -38,8 +39,7 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 | | akcje legalne 1,39x, ponad 94% buforu puste | `W/akcje.json` | `eksperymenty.py akcje` |
 | Agent (`trening`) | krzywe, wyniki koncowe, korzen | `future_work/analiza/pomiary_rozdzial8.csv`, `tabela_koncowa.tex`, `future_work/logi/` | `src/train8.py` |
 | | turniej, remisy, wplyw drzewa przy ewaluacji | `future_work/analiza/turniej.csv` | `src/ewal8.py` |
-| Pitfalls (`pulapki`) | sufit z 90/30 daje 4 na karcie; udzial 6,3% z komentarza sie nie odtworzyl (9-14%), wiec nie ma go w artykule | komentarz w `homm3/rdzen.py` (`zadaj_obrazenia`) | - |
-| | reset 1,81 / 1,91 / 1,97 | `W/wznawianie.json` | `eksperymenty.py wznawianie` |
+| Pitfalls (`pulapki`) | reset 1,81 / 1,91 / 1,97 | `W/wznawianie.json` | `eksperymenty.py wznawianie` |
 | | 139 epizodow na 204800 krokow | `P/kontrola.json` | `src/benchark.py` |
 | Reproducibility | 28% kosztu operacji deterministycznych przy B = 2048 (371484 -> 266219; 18% przy B = 4096) | `pomiary/determinizm/20261230-185845/` | `eksperymenty.py klasa2` z `XLA_FLAGS=--xla_gpu_deterministic_ops=true` |
 
@@ -70,14 +70,18 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 4. **Dwa silniki.** `P/` i `L/` to silnik monolityczny (szczyt 371011),
    `W/` to modularny (358040). Oba gesty, chyba ze nazwa ma `gather`.
 5. **Powtorzenia** roznia sie miedzy plikami (5, 7, 8 lub 15; `sims_sweep` 2).
-   Zegar SM zapisany w `otoczenie`: 2550-2715 MHz, nie zawsze 2550.
+   Zegar SM zapisany w `otoczenie`: 2550-2730 MHz, nie zawsze 2550.
    Sterownik: 580.178.04 w `W/`, 580.173.02 w `P/`,
-   580.196.11 w `pomiary/zasieg_gesty/`.
+   580.196.11 w `pomiary/zasieg_gesty/` i `W/klasy_gather_*/`.
 
 6. **`pomiary/koszt_petli/`** policzono lokalnie (RTX 4060 Laptop, JAX 0.10.2),
    a nie na serwerze, wiec wartosci z petlami liczonymi raz roznia sie o ulamek
    procenta do kilku procent od `W/ablacja3.json`. Sluza do sprawdzenia
    kolejnosci mechanik, nie jako liczby do tabeli.
+
+7. **Koszt klasy w ms** to roznica `czas_najkrotszy_s / kroki_w_serii` miedzy
+   kolejnymi wierszami, dla calego wsadu, a nie jednej instancji. Klasy sa
+   dokladane po kolei (III, II, IV, I), wiec wynik zalezy od tej kolejnosci.
 
 ## Dane, ktorych artykul nie uzywa
 
