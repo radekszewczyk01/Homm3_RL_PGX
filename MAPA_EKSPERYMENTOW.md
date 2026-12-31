@@ -35,6 +35,7 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 | | N^2,40 i N^2,24 (B = 256, N = 50-600) | `P/bench_wykladnik_v3.json`, pole `sims_sweep` | `src/benchark.py` |
 | | rezerwacja K, model T = aN + bL(K+1), glebokosci | `pomiary/koszt_drzewa/20261228-212535_58/` | `src/koszt_drzewa.py` |
 | | aktualizacja rzadka 9-44x, drzewa identyczne | `pomiary/koszt_drzewa/20261230-083940_58_rzadki/` | `src/koszt_drzewa_rzadki.py` |
+| | szybka fala w drzewie: 1,16-1,35x z rzadka aktualizacja, najwyzej 1,03x z oryginalna, razem 12-51x (B = 512, N = 100) | `pomiary/koszt_drzewa/20261231-1411*_gather/` (trzy katalogi, po jednym na karte) | `src/koszt_drzewa_gather.py` |
 | | bufory a liczba akcji: 2535 / 1782 / 1518 (BEZ sieci, B = 128, N = 32) | `W/drzewo.json` | `uruchom/03_drzewo.sh` |
 | | akcje legalne 1,39x, ponad 94% buforu puste | `W/akcje.json` | `eksperymenty.py akcje` |
 | Agent (`trening`) | krzywe, wyniki koncowe, korzen | `future_work/analiza/pomiary_rozdzial8.csv`, `tabela_koncowa.tex`, `future_work/logi/` | `src/train8.py` |
@@ -82,6 +83,12 @@ Skroty: `W/` = `homm3_modularny/wyniki/`, `P/` = `pomiary/przepustowosc/`,
 7. **Koszt klasy w ms** to roznica `czas_najkrotszy_s / kroki_w_serii` miedzy
    kolejnymi wierszami, dla calego wsadu, a nie jednej instancji. Klasy sa
    dokladane po kolei (III, II, IV, I), wiec wynik zalezy od tej kolejnosci.
+
+8. **Drzewa przy B = 1024 i 2048** maja w `20261231-1411*_gather/` inne skroty
+   niz w `20261230-083940_58_rzadki/` (trzy z czterech punktow), choc w obrebie
+   jednego przebiegu obie fale daja drzewa identyczne. Przy B = 512 skroty
+   zgadzaja sie takze miedzy przebiegami i tylko tego dotyczy artykul.
+   Przyczyny nie sprawdzono.
 
 ## Dane, ktorych artykul nie uzywa
 
